@@ -7,7 +7,7 @@ on:
 
 jobs:
   release:
-    runs-on: ${{ vars.CI_RUNNER_STANDARD || 'ubuntu-latest' }}
+    runs-on: ubuntu-latest
 
     steps:
       - name: 🚚 Get latest code
